@@ -1,0 +1,36 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#fff8f8;color:#633f3f}
+.top{background:#f7a8b9;color:white;text-align:center;padding:9px;font-size:14px}
+header{position:sticky;top:0;z-index:5;background:#fffdfd;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #ffd7df}
+.logo{font-size:29px;font-weight:800;color:#c95d73}
+nav{display:flex;gap:22px;flex-wrap:wrap;justify-content:center}
+nav a{text-decoration:none;color:#633f3f;font-weight:bold}
+nav a:hover{color:#e8758d}
+.cart{border:0;background:#ffe1e8;border-radius:25px;padding:10px 15px;font-size:17px}
+.hero{min-height:570px;padding:70px 9%;display:flex;align-items:center;justify-content:space-between;gap:40px;background:linear-gradient(135deg,#fff1f4,#ffe1e8)}
+.hero>div:first-child{max-width:560px}
+.eyebrow{color:#df6f89;font-weight:bold;letter-spacing:1px;margin-bottom:12px}
+h1{font-size:58px;line-height:1.08;margin-bottom:20px}
+h2{font-size:40px;margin-bottom:28px}
+.intro{font-size:18px;line-height:1.7;margin-bottom:28px}
+.button{display:inline-block;border:0;background:#f58ba2;color:#fff;padding:14px 26px;border-radius:30px;font-weight:bold;text-decoration:none;cursor:pointer}
+.button:hover,.product button:hover{background:#df6f89}
+.hero-art{width:390px;height:390px;border-radius:50%;background:#fff8f3;display:flex;align-items:center;justify-content:center;font-size:130px;position:relative;box-shadow:0 15px 40px #b464781f}
+.hero-art div{font-size:115px}.hero-art::after{content:"♡";position:absolute;right:55px;top:35px;color:#f58ba2;font-size:65px}
+.benefits{background:white;padding:35px 7%;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.benefits div{font-size:28px}.benefits b,.benefits span{display:block;font-size:15px;margin-top:7px}.benefits span{font-size:13px;color:#8c7070}
+.section{padding:75px 8%;text-align:center}
+.categories,.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card,.product{background:white;border:2px solid #ffd8df;border-radius:24px;padding:18px;box-shadow:0 7px 20px #64323c0d}
+.card:hover{transform:translateY(-5px)}
+.emoji{background:#fff0f3;border-radius:18px;padding:28px;font-size:75px;margin-bottom:15px}
+.shop{background:#fff0f3}.products{grid-template-columns:repeat(3,1fr)}
+.product{text-align:left;border:0}.product-image{height:260px;border-radius:18px;background:#fff4f6;display:flex;align-items:center;justify-content:center;font-size:100px;margin-bottom:16px}
+.product p{color:#8c7070;margin:8px 0 12px}.product strong{display:block;color:#d85f78;font-size:21px;margin-bottom:12px}.product button{width:100%;border:0;background:#f58ba2;color:white;padding:12px;border-radius:20px;font-weight:bold;cursor:pointer}
+.about{padding:85px 8%;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-art{min-height:330px;background:#ffdce4;border-radius:35px;display:flex;align-items:center;justify-content:center;font-size:75px}
+.about p:not(.eyebrow){line-height:1.8;margin-bottom:15px}
+.contact{text-align:center;padding:75px 20px;background:#ffe3e9}.contact p{margin-bottom:22px}
+footer{background:#633f3f;color:#fff;text-align:center;padding:35px;font-size:24px}footer small{font-size:13px}
+@media(max-width:800px){header{flex-direction:column;gap:13px}.hero{flex-direction:column;text-align:center}.hero-art{width:280px;height:280px}.hero h1{font-size:42px}.benefits,.categories,.products,.about{grid-template-columns:1fr}.about{gap:30px}}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tejidos.Juls 🧶</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="top">♡ Hecho a mano con mucho amor ♡</div>
+
+  <header>
+    <div class="logo">tejidos.juls 🧶</div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#tienda">Tienda</a>
+      <a href="#categorias">Categorías</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="cart">🛒 <span id="contador">0</span></button>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div>
+        <p class="eyebrow">♡ BIENVENIDA A TEJIDOS.JULS ♡</p>
+        <h1>Tejidos que<br>abrazan tu día 🩷</h1>
+        <p class="intro">Piezas tejidas a mano con mucho amor y dedicación, especialmente para ti.</p>
+        <a class="button" href="#tienda">Ver tienda ♡</a>
+      </div>
+      <div class="hero-art">🧶<div>🐰</div>♡</div>
+    </section>
+
+    <section class="benefits">
+      <div>🧶 <b>Hecho a mano</b><span>Piezas únicas</span></div>
+      <div>🎀 <b>Materiales bonitos</b><span>Suaves y de calidad</span></div>
+      <div>📦 <b>Envíos</b><span>A todo Ecuador</span></div>
+      <div>💗 <b>Personalizados</b><span>Hechos para ti</span></div>
+    </section>
+
+    <section id="categorias" class="section">
+      <p class="eyebrow">♡ ELIGE TU FAVORITO ♡</p>
+      <h2>Categorías</h2>
+      <div class="categories">
+        <div class="card"><div class="emoji">🧸</div><h3>Amigurumis</h3></div>
+        <div class="card"><div class="emoji">👜</div><h3>Bolsos</h3></div>
+        <div class="card"><div class="emoji">👚</div><h3>Tops y prendas</h3></div>
+        <div class="card"><div class="emoji">🌸</div><h3>Accesorios</h3></div>
+      </div>
+    </section>
+
+    <section id="tienda" class="section shop">
+      <p class="eyebrow">♡ PRODUCTOS ♡</p>
+      <h2>Mis favoritos 🧶</h2>
+      <div class="products">
+        <article class="product">
+          <div class="product-image">🐰</div>
+          <h3>Conejita tejida</h3><p>Amigurumi hecho a mano.</p>
+          <strong>$15.00</strong>
+          <button onclick="agregarCarrito('Conejita tejida')">Agregar al carrito ♡</button>
+        </article>
+        <article class="product">
+          <div class="product-image">👜</div>
+          <h3>Bolso Flor</h3><p>Bolso tejido con detalle floral.</p>
+          <strong>$20.00</strong>
+          <button onclick="agregarCarrito('Bolso Flor')">Agregar al carrito ♡</button>
+        </article>
+        <article class="product">
+          <div class="product-image">🌸</div>
+          <h3>Llavero Flor</h3><p>Pequeño accesorio tejido.</p>
+          <strong>$5.00</strong>
+          <button onclick="agregarCarrito('Llavero Flor')">Agregar al carrito ♡</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="about">
+      <div class="about-art">🧶 🩷 🧸</div>
+      <div>
+        <p class="eyebrow">♡ CONOCE MI HISTORIA ♡</p>
+        <h2>Hola, soy Juls 🩷</h2>
+        <p>Cada tejido está hecho a mano, puntada a puntada, para crear algo bonito, especial y único.</p>
+        <p>Gracias por apoyar mi pequeño emprendimiento. ♡</p>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact">
+      <h2>¿Hacemos algo bonito? 🩷</h2>
+      <p>Escríbeme para pedidos y productos personalizados.</p>
+      <button class="button" onclick="contactarWhatsApp()">💬 Escribirme por WhatsApp</button>
+    </section>
+  </main>
+
+  <footer>tejidos.juls 🧶<br><small>Hecho a mano con mucho amor ♡</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
